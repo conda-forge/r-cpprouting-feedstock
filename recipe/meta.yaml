@@ -3,7 +3,7 @@
 
 package:
   name: r-cpprouting
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3b13d05f607a72e2b5d7e57c97d751015501fa4742d855f3697d4da925de09e1
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
